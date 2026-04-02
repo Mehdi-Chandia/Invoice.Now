@@ -21,7 +21,7 @@ const Home = () => {
                     initial={{opacity:0 ,x:-100 }} animate={{opacity:1, x:0}}
                     transition={{duration:1 ,delay:1, ease:"easeInOut"}}
                     className="px-6 py-12 md:px-16 md:py-24 md:text-left text-center">
-                    <h1 className="text-6xl font-bold sm:text-4xl md:text-5xl lg:text-6xl text-purple-700 leading-tight">
+                    <h1 className="text-5xl font-bold sm:text-4xl md:text-5xl lg:text-6xl text-purple-700 leading-tight">
                         Create Professional Invoices in Seconds
                     </h1>
                     <p className="text-gray-500 mt-4 w-full max-w-xl">
