@@ -36,10 +36,10 @@ const Navbar = () => {
                 <Link className="hover:text-blue-600" to={"/contact"}> <li>Contact us</li></Link>
             </ul>
             <div className="flex gap-3">
-            <a className=" hover:text-[#8245ec]" href="https://github.com/Mehdi-Chandia">
+            <a className=" hover:text-[#8245ec]" href="https://github.com/Mehdi-Chandia" target={"_blank"}>
                 <FaGithub  size={24}/>
             </a>
-                <a href="/" className=" hover:text-[#8245ec]">
+                <a href="https://www.linkedin.com/in/muhammad-mehdi-b08a753bb/" target={"_blank"} className=" hover:text-[#8245ec]">
                     <FaLinkedin size={24}/>
                 </a>
             </div>

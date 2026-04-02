@@ -18,7 +18,7 @@ const Footer = () => {
                         <FaGithub size={20} />
                     </a>
                     <a
-                        href="https://linkedin.com"
+                        href="https://www.linkedin.com/in/muhammad-mehdi-b08a753bb/"
                         target="_blank"
                         rel="noopener noreferrer"
                         className="hover:text-blue-600 transition-colors"
